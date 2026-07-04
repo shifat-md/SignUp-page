@@ -12,12 +12,39 @@ import FAQs from './components/FAQs'
 import TestiMonial from './components/TestiMonial'
 import LatestBlog from './components/LatestBlog'
 import Footer from './components/Footer'
+import { createBrowserRouter } from "react-router";
+import { RouterProvider } from "react-router/dom";
+
+const router = createBrowserRouter([
+  {
+    path: "/",
+    element:<Home/>
+  },
+  {
+    path: "/about",
+    element:<AboutUs/>
+  },
+  {
+    path: "/schedule",
+    element:<EventSchedule/>
+  },
+  {
+    path: "/blog",
+    element:<LatestBlog/>
+  },
+  {
+    path: "/contact",
+    element:<Footer/>
+  },
+]);
+
 
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <Home/>
-    <AboutUs/>
+      <RouterProvider router={router} />,
+    
+    
     <CoreFeature/>
     <OurSpeakers/>
     <EventSchedule/>

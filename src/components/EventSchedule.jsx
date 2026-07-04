@@ -4,6 +4,7 @@ import Flex from './Flex'
 import EventOne from './EventOne'
 import EventTwo from './EventTwo'
 import EventThree from './EventThree'
+import NavBar from './NavBar'
 
 const EventSchedule = () => {
     const [activeDay,setActiveDay] = useState("Day 01")
@@ -22,8 +23,10 @@ const EventSchedule = () => {
 
     return (
         <>
+        
             <div className='bg-[url(./assets/EventSc.png)] bg-cover bg-center bg-no-repeat py-37.5'>
                 <Container>
+            
                     <div className='w-201 mx-87.5'>
                         <Flex className='gap-4 justify-center'>
                             <div className='h-1.5 w-1.5 gap-4 bg-primary rounded-full my-auto'></div>

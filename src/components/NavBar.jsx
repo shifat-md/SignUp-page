@@ -3,6 +3,7 @@ import Logo from "../assets/Link.png"
 import Container from './Container'
 import Flex from './Flex'
 import Button from './Button'
+import { NavLink } from "react-router";
 
 const NavBar = () => {
     return (
@@ -14,12 +15,30 @@ const NavBar = () => {
                             <img src={Logo} alt="" />
                         </div>
                         <ul className='flex gap-5 items-center'>
-                            <li>Home</li>
-                            <li>About Us</li>
-                            <li>Schedule</li>
-                            <li>Blog</li>
+                            <li>
+                                <NavLink to="/" end>
+        Home
+      </NavLink>
+                            </li>
+                            <li>
+                                <NavLink to="/about" end>
+        About Us
+      </NavLink>
+                            </li>
+                            <li>
+                                <NavLink to="/schedule" end>
+        Schedule
+      </NavLink>
+                            </li>
+                            <li>
+                                <NavLink to="/blog" end>
+        Blog
+      </NavLink>
+                            </li>
                             <li>Pages</li>
-                            <li>Contact Us</li>
+                            <li><NavLink to="/contact" end>
+        Contact Us
+      </NavLink></li>
                         </ul>
                         <Button>Join the Conference</Button>
                     </Flex>

@@ -3,6 +3,7 @@ import Container from './Container'
 import Flex from './Flex'
 import AboutImg from '../assets/aboutUs.png'
 import Button from './Button'
+import NavBar from './NavBar'
 import Icon1 from '../assets/iconone.png'
 import Icon2 from '../assets/icontwo.png'
 import Icon3 from '../assets/iconthree.png'
@@ -11,6 +12,7 @@ import ScrollVelocity from './ScrollVelocity/ScrollVelocity'
 const AboutUs = () => {
     return (
         <>
+        
             <ScrollVelocity
                 texts={['Latest Updates * New Announcements * Workshop Alerts * Live Notices * Event Countdown *']}
                 velocity={100}
@@ -20,6 +22,7 @@ const AboutUs = () => {
                 stiffness={400}
             />
             <Container>
+                <NavBar/>
                 <Flex>
                     <div className='w-169.5 pt-25'>
                         <img src={AboutImg} alt="" />

@@ -13,9 +13,10 @@
     "@tailwindcss/vite": "^4.3.1",
     "countdown-date-time": "^1.0.4",
     "motion": "^12.41.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
     "react-icons": "^5.7.0",
+    "react-router": "^8.1.0",
     "react-slick": "^0.31.0",
     "slick-carousel": "^1.8.1",
     "tailwindcss": "^4.3.1"
