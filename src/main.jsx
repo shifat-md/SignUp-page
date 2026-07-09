@@ -14,27 +14,22 @@ import LatestBlog from './components/LatestBlog'
 import Footer from './components/Footer'
 import { createBrowserRouter } from "react-router";
 import { RouterProvider } from "react-router/dom";
+import SignUp from './components/SignUp'
+import RootLayout from './components/RootLayout'
 
-const router = createBrowserRouter([
+let router = createBrowserRouter([
   {
     path: "/",
-    element:<Home/>
-  },
-  {
-    path: "/about",
-    element:<AboutUs/>
-  },
-  {
-    path: "/schedule",
-    element:<EventSchedule/>
-  },
-  {
-    path: "/blog",
-    element:<LatestBlog/>
-  },
-  {
-    path: "/contact",
-    element:<Footer/>
+    Component: RootLayout,
+    children: [
+      { index: true, Component: Home },
+      { path: "about", Component: AboutUs },
+      { path: "schedule", Component: EventSchedule },
+      { path: "blog", Component: LatestBlog },
+      { path: "contact", Component: SignUp },
+      { path: "pages", Component: Video  },
+      
+    ],
   },
 ]);
 
@@ -44,15 +39,15 @@ createRoot(document.getElementById('root')).render(
   <StrictMode>
       <RouterProvider router={router} />,
     
-    
-    <CoreFeature/>
-    <OurSpeakers/>
-    <EventSchedule/>
-    <PricingPlan/>
-    <Video/>
-    <FAQs/>
-    <TestiMonial/>
-    <LatestBlog/>
-    <Footer/>
+    {/* <SignUp/> */}
+     {/* <CoreFeature/> */}
+    {/* <OurSpeakers/> */}
+    {/* <EventSchedule/> */}
+    {/* <PricingPlan/> */}
+    {/* <Video/> */}
+    {/* <FAQs/> */}
+    {/* <TestiMonial/> */}
+    {/* <LatestBlog/>  */}
+    {/* <Footer/> */}
   </StrictMode>
 )
